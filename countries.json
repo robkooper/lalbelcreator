@@ -1,6 +1,16 @@
 [
   {
-    "country": [ "Belgium", "BE" ],
+    "country": ["Australia", "AU"],
+    "format": [
+      "{address1}",
+      "{address2}",
+      "{address3}",
+      "{city} {state} {postalcode}",
+      "{country}"
+    ]
+  },
+  {
+    "country": ["Austria", "AT"],
     "format": [
       "{address1}",
       "{address2}",
@@ -8,8 +18,19 @@
       "{postalcode} {city}",
       "{country}"
     ]
-  }, {
-    "country": [ "Canada", "CA"],
+  },
+  {
+    "country": ["Belgium", "BE"],
+    "format": [
+      "{address1}",
+      "{address2}",
+      "{address3}",
+      "{postalcode} {city}",
+      "{country}"
+    ]
+  },
+  {
+    "country": ["Canada", "CA"],
     "format": [
       "{address1}",
       "{address2}",
@@ -17,8 +38,9 @@
       "{city}, {state}  {postalcode}",
       "{country}"
     ]
-  }, {
-    "country": [ "Finland", "FI" ],
+  },
+  {
+    "country": ["Denmark", "DK"],
     "format": [
       "{address1}",
       "{address2}",
@@ -26,8 +48,9 @@
       "{postalcode} {city}",
       "{country}"
     ]
-  }, {
-    "country": [ "Italy", "IT" ],
+  },
+  {
+    "country": ["Finland", "FI"],
     "format": [
       "{address1}",
       "{address2}",
@@ -35,8 +58,9 @@
       "{postalcode} {city}",
       "{country}"
     ]
-}, {
-    "country": [ "Netherlands", "NL" ],
+  },
+  {
+    "country": ["France", "FR"],
     "format": [
       "{address1}",
       "{address2}",
@@ -44,8 +68,9 @@
       "{postalcode} {city}",
       "{country}"
     ]
-  }, {
-    "country": [ "Portugal", "PT" ],
+  },
+  {
+    "country": ["Germany", "DE"],
     "format": [
       "{address1}",
       "{address2}",
@@ -53,8 +78,100 @@
       "{postalcode} {city}",
       "{country}"
     ]
-  }, {
-    "country": [ "South Korea", "Korea Rep", "SK"],
+  },
+  {
+    "country": ["Iceland", "IS"],
+    "format": [
+      "{address1}",
+      "{address2}",
+      "{address3}",
+      "{postalcode} {city}",
+      "{country}"
+    ]
+  },
+  {
+    "country": ["Italy", "IT"],
+    "format": [
+      "{address1}",
+      "{address2}",
+      "{address3}",
+      "{postalcode} {city} {state}",
+      "{country}"
+    ]
+  },
+  {
+    "country": ["Netherlands", "NL"],
+    "format": [
+      "{address1}",
+      "{address2}",
+      "{address3}",
+      "{postalcode} {city}",
+      "{country}"
+    ]
+  },
+  {
+    "country": ["Norway", "NO"],
+    "format": [
+      "{address1}",
+      "{address2}",
+      "{address3}",
+      "{postalcode} {city}",
+      "{country}"
+    ]
+  },
+  {
+    "country": ["Portugal", "PT"],
+    "format": [
+      "{address1}",
+      "{address2}",
+      "{address3}",
+      "{postalcode} {city}",
+      "{country}"
+    ]
+  },
+  {
+    "country": ["South Korea", "Republic of Korea", "Korea Rep", "Korea", "KR"],
+    "format": [
+      "{address1}",
+      "{address2}",
+      "{address3}",
+      "{state}",
+      "{city} {postalcode}",
+      "{country}"
+    ]
+  },
+  {
+    "country": ["Spain", "ES"],
+    "format": [
+      "{address1}",
+      "{address2}",
+      "{address3}",
+      "{postalcode} {city}",
+      "{country}"
+    ]
+  },
+  {
+    "country": ["Sweden", "SE"],
+    "format": [
+      "{address1}",
+      "{address2}",
+      "{address3}",
+      "{postalcode} {city}",
+      "{country}"
+    ]
+  },
+  {
+    "country": ["Switzerland", "CH"],
+    "format": [
+      "{address1}",
+      "{address2}",
+      "{address3}",
+      "{postalcode} {city}",
+      "{country}"
+    ]
+  },
+  {
+    "country": ["United Kingdom", "UK", "GB"],
     "format": [
       "{address1}",
       "{address2}",
@@ -64,33 +181,14 @@
       "{postalcode}",
       "{country}"
     ]
-  }, {
-    "country": [ "Switzerland", "CH" ],
+  },
+  {
+    "country": ["United States of America", "United States", "USA", "US"],
     "format": [
       "{address1}",
       "{address2}",
       "{address3}",
-      "{postalcode} {city}",
-      "{country}"
-    ]
-}, {
-    "country": [ "United Kingdom", "UK"],
-    "format": [
-      "{address1}",
-      "{address2}",
-      "{address3}",
-      "{city}",
-      "{state}",
-      "{postalcode}",
-      "{country}"
-    ]
-  }, {
-    "country": [ "United States of America", "USA", "US"],
-    "format": [
-      "{address1}",
-      "{address2}",
-      "{address3}",
-      "{postalcode} {state}, {city}",
+      "{city}, {state} {postalcode}",
       "{country}"
     ]
   }
