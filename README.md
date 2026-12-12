@@ -59,7 +59,8 @@ The application takes the following arguments (all of them will have defaults)
 | --padding [PADDING]<br />-p [PADDING] | extra padding inside the label | 4 |
 | --font [FONT]<br />-f [FONT] | font to use for label | Times-Roman |
 | --drawbox<br />-d |draw a box around the label | false |
-| --input [INPUT]<br />-i [INPUT] | tsv file with addresses | address.tsv |
+| --input [INPUT]<br />-i [INPUT] | tsv or xlsx file with addresses | address.tsv |
+| --sheet [SHEET] | sheet to use when the input is an xlsx file | first sheet |
 | --mappings [MAPPINGS]<br />-m [MAPPINGS] | file with mappings from tsv to address format | mappings.json |
 | --country [COUNTRY]<br/>-c [COUNTRY] |country to not add to label and use for addresses with no country specified | USA |
 | --sort<br />-s | sort the labels by last name (if there is no last name column value, the last word of the name is used, ignoring a trailing "Family") | false |
